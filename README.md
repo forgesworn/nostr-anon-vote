@@ -2,6 +2,8 @@
 
 Anonymous voting on Nostr with LSAG ring signatures — double-vote prevention without revealing identity.
 
+**Needs:** Node.js or a browser (no minimum stated). No network of its own: the caller publishes events. Nostr keys for the voter ring. No money, no account.
+
 ## Features
 
 - **Anonymous ballots** — LSAG ring signatures prove group membership without revealing which member voted
